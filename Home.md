@@ -26,4 +26,4 @@ Here you will find a list of our CRC definitions as well as our UML class diagra
 [[https://github.com/DavidWatkins/ClientETFTrader/blob/master/crcuml/Order.PNG|alt=Order]]
 
 #UML Diagram for project
-[[https://github.com/DavidWatkins/ClientETFTrader/blob/master/crcuml/UML.png|alt=uml]]
+[[https://github.com/DavidWatkins/ClientETFTrader/blob/master/crcuml/UML2.png|alt=uml]]
