@@ -6,7 +6,7 @@ Here are the tests :)
    **Summary:** Tests whether the login screen is displayed  
    **Test Data:** The URL of the homepage is input into the address bar of the web browser  
    **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Pre-conditions:** i) node server is running, ii) mongodb instance is running, iii) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]   
@@ -17,8 +17,8 @@ Here are the tests :)
    **Summary:** Tests whether the signup form is displayed  
    **Test Data:** None  
    **Expected Result:** The signup form is displayed  
-   **Pre-conditions:** i) User clicks the "Signup" link on the homepage  
-   **Post-conditions:** i) Waiting for user to input email and password  
+   **Pre-conditions:** i) User clicks the "Signup" link on the login page
+   **Post-conditions:** i) Waiting for user to input email and password to signup  
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot2.png|alt=Test T2]] 
 
@@ -26,87 +26,87 @@ Here are the tests :)
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the user can signup as a new user   
-   **Test Data:** Email and Password input into the corresponding fields on the signup form  
-   **Expected Result:** User's login information is stored in the database  
-   **Pre-conditions:** i) User inputs email and password in the signup form and presses the "Signup" button    
-   **Post-conditions:** i) User's login information is stored in the database and the login page is displayed to the user  
+   **Test Data:** Email and Password is input into the corresponding fields on the signup form   
+   **Expected Result:** User's login information is stored in the database and the login page is displayed 
+   **Pre-conditions:** i) User inputs email and password in the signup form, ii) User presses the "Signup" button    
+   **Post-conditions:** i) Waiting for user to log in using the account created    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot3.png|alt=Test T3]] 
   
 **4. Test Case ID: T4**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the user can login to the site       
-   **Test Data:** Email and Password input into the corresponding fields on the signup form    
-   **Expected Result:** User is able to log in and the homepage is displayed  
+   **Summary:** Tests whether the user can login         
+   **Test Data:** Email and Password is input into the corresponding fields on the login form    
+   **Expected Result:** User is able to log in and the dashboard is displayed  
    **Pre-conditions:** i) User's login information is stored in the database  
-   **Post-conditions:** i) User is logged in and the homepage is displayed   
+   **Post-conditions:** i) User is logged in and the dashboard is displayed   
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot4.png|alt=Test T4]]  
   
 **5. Test Case ID: T5**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the dashboard is displayed correctly    
+   **Test Data:** None  
+   **Expected Result:** All the elements of the dashboard page is displayed correctly    
+   **Pre-conditions:** i) User is logged in    
+   **Post-conditions:** i) Waiting for the user to submit an order    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot5.png|alt=Test T5]] 
   
 **6. Test Case ID: T6**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the graph of ETF top bids over time is working correctly on the dashboard     
+   **Test Data:** The ETF top bids from the server   
+   **Expected Result:** The data is displayed correctly and the user is able to hover over a data-point in the graph to get more detail    
+   **Pre-conditions:** i) mongodb instance is running, ii) exchange_simulator server is running, iii) user is logged in     
+   **Post-conditions:** i) Waiting for user to submit an order  
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot6.png|alt=Test T6]] 
   
 **7. Test Case ID: T7**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the order history is clean for a new user    
+   **Test Data:** The order history in the database of a new user    
+   **Expected Result:** The order history is empty, i.e. there are no orders in the "Past Trades" page     
+   **Pre-conditions:** i) User clicked on the "Past Trades" link on the sidebar, ii) User is logged in using a new account    
+   **Post-conditions:** i) The order history is displayed to the user    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot7.png|alt=Test T7]] 
   
 **8. Test Case ID: T8**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the user can input an amount in the "Place Trade" section of the dashboard      
+   **Test Data:** An amount is typed into the input box in the "Place Trade" section of the dashboard   
+   **Expected Result:** The user is able to input an amount in the "Place Trade" section of the dashboard   
+   **Pre-conditions:** i) User is logged in    
+   **Post-conditions:** i) Waiting for user to click the "Add Trade" button      
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot8.png|alt=Test T8]] 
   
 **9. Test Case ID: T9**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Summary:** Tests whether a confirmation message is displayed when the user adds a trade    
+   **Test Data:** An amount is input by the user to add a new trade    
    **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Pre-conditions:** i) User clicked the "Add Trade" button    
+   **Post-conditions:** i) Waiting for user to confirm or cancel the trade    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot9.png|alt=Test T9]] 
   
 **10. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the newly added trade is displayed in the "5 Most Recent Trades" section of the dashboard    
+   **Test Data:** The trade history of the user    
+   **Expected Result:** The newly added trade is divided properly and displayed in the "5 Most Recent Trades" section of the dashboard    
+   **Pre-conditions:** i) User has added a trade with a valid amount     
+   **Post-conditions:** i) Waiting for user to add more trades    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot10.png|alt=Test T10]]  
 
