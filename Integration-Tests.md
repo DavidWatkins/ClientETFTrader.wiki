@@ -14,7 +14,7 @@ Here are the tests :)
 **2. Test Case ID: T2**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the user gets the form to signup as a new user  
+   **Summary:** Tests whether the signup form is displayed  
    **Test Data:** None  
    **Expected Result:** The signup form is displayed  
    **Pre-conditions:** i) User clicks the "Signup" link on the homepage  
@@ -25,13 +25,13 @@ Here are the tests :)
 **3. Test Case ID: T3**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the user can signup as a new user   
+   **Test Data:** Email and Password input into the corresponding fields on the signup form  
+   **Expected Result:** User's login information is stored in the database  
+   **Pre-conditions:** i) User inputs email and password in the signup form and presses the "Signup" button    
+   **Post-conditions:** i) User's login information is stored in the database and the login page is displayed to the user  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot3.png|alt=Test T3]] 
   
 **4. Test Case ID: T4**  
   
