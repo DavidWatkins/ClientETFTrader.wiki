@@ -8,7 +8,7 @@ Here are the tests :)
    Pre-conditions: 
       * node server is running
       * mongodb is running
-      * exchange-simulator server is running
+      * exchange-simulator server is running  
    Post-conditions: 
       * Waiting for user to input login information  
 
