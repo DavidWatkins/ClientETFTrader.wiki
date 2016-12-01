@@ -8,7 +8,6 @@ Here are the tests :)
    **Expected Result:** The login page is displayed  
    **Pre-conditions:** i) node server is running, ii) mongodb instance is running, iii) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]   
@@ -21,7 +20,6 @@ Here are the tests :)
    **Expected Result:** The signup form is displayed  
    **Pre-conditions:** i) User clicks the "Signup" link on the login page  
    **Post-conditions:** i) Waiting for the user to input email and password to signup  
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot2.png|alt=Test T2]] 
@@ -34,7 +32,6 @@ Here are the tests :)
    **Expected Result:** User's login information is stored in the database and the login page is displayed 
    **Pre-conditions:** i) User inputs email and password in the signup form, ii) User presses the "Signup" button    
    **Post-conditions:** i) Waiting for user to log in using the account created    
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot3.png|alt=Test T3]] 
@@ -47,7 +44,6 @@ Here are the tests :)
    **Expected Result:** User is able to log in and the dashboard is displayed  
    **Pre-conditions:** i) User's login information is stored in the database  
    **Post-conditions:** i) User is logged in and the dashboard is displayed   
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot4.png|alt=Test T4]]  
@@ -60,7 +56,6 @@ Here are the tests :)
    **Expected Result:** All the elements of the dashboard page are displayed correctly    
    **Pre-conditions:** i) User is logged in    
    **Post-conditions:** i) Waiting for the user to submit an order    
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot5.png|alt=Test T5]] 
@@ -73,7 +68,6 @@ Here are the tests :)
    **Expected Result:** The data is displayed correctly and the user is able to hover over a data-point in the graph to get more detail    
    **Pre-conditions:** i) mongodb instance is running, ii) exchange_simulator server is running, iii) user is logged in     
    **Post-conditions:** i) Waiting for the user to submit an order  
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot6.png|alt=Test T6]] 
@@ -86,7 +80,6 @@ Here are the tests :)
    **Expected Result:** The order history is empty, i.e. no previous orders are displayed in the "Past Trades" page     
    **Pre-conditions:** i) User clicked on the "Past Trades" link on the sidebar, ii) User is logged in using a new account    
    **Post-conditions:** i) The order history is displayed to the user    
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot7.png|alt=Test T7]] 
@@ -99,7 +92,6 @@ Here are the tests :)
    **Expected Result:** The user is able to input an amount in the "Place Trade" section of the dashboard   
    **Pre-conditions:** i) User is logged in    
    **Post-conditions:** i) Waiting for user to click the "Add Trade" button      
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot8.png|alt=Test T8]] 
@@ -112,7 +104,6 @@ Here are the tests :)
    **Expected Result:** A confirmation message is displayed, asking the user to either confirm or cancel the trade    
    **Pre-conditions:** i) User clicked the "Add Trade" button    
    **Post-conditions:** i) Waiting for the user to confirm or cancel the trade    
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot9.png|alt=Test T9]] 
@@ -125,7 +116,6 @@ Here are the tests :)
    **Expected Result:** The newly added trade is divided properly and displayed in the "5 Most Recent Trades" section of the dashboard    
    **Pre-conditions:** i) User has added a trade with a valid amount     
    **Post-conditions:** i) The newly added trade is displayed in the "5 Most Recent Trades" section    
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot10.png|alt=Test T10]]  
@@ -138,7 +128,6 @@ Here are the tests :)
    **Expected Result:** The newly added trade is displayed in the "Past Trades" page   
    **Pre-conditions:** i) User added a new trade    
    **Post-conditions:** i) The order history of the user is displayed in the "Past Trade" page, including the newly added trade    
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot11.png|alt=Test T1]]
@@ -151,7 +140,6 @@ Here are the tests :)
    **Expected Result:** The new order is added to the database     
    **Pre-conditions:** i) User has unfulfilled orders pending    
    **Post-conditions:** i) The new order is added to the database     
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot12.png|alt=Test T1]]
@@ -164,7 +152,6 @@ Here are the tests :)
    **Expected Result:** The order history is displayed, sorted by the date added    
    **Pre-conditions:** i) The user has added at least two orders    
    **Post-conditions:** i) The order history of the user is displayed  
-
    **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot13.png|alt=Test T1]]
