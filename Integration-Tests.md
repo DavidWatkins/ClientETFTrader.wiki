@@ -270,55 +270,58 @@ Here are the tests :)
 **20. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
+   **Summary:** Tests whether an invalid amount show up on recent trades  
+   **Test Data:** An negative invalid amount  
+   **Expected Result:** The invalid does not show up since a split should not occur 
+   **Steps:** i) Submit an invalid amount ii) Refresh the page  
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
-
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot20.png|alt=Test T20]]
+   iv)the webpage accepts a negative invalid amount  v) Split does not occur   
+   **Post-conditions:** None  
+   **Result:** Passed
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T20]]
 
 **21. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
-
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T21]]
+   **Summary:** The Dashboard chart refreshes after a set amount of time to display more data   
+   **Test Data:** The Dasboard   
+   **Expected Result:** The Dasboard is refreshed without the user having to refresh the page
+   **Steps:** Other than being on the Dashboard the user does nothing   
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running
+    iv) The chart logic is working     
+   **Post-conditions:** Should Update again
+   **Result:**  Passed   
+    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T22]]
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot22.png|alt=Test T21]]
 
 **22. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
+   **Summary:** Tests whether the user can log out   
+   **Test Data:** None  
+   **Expected Result:** A blank login page is displayed    
+   **Steps:** i) User is on any of the pages ii) The user clicks on logout  
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
-
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot22.png|alt=Test T22]]
+   iv) Passport logic works
+   **Post-conditions:** i) Waiting for user to input login information    
+   **Result:** Passed
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot24.png|alt=Test T22]]
 
 **23. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
+   **Summary:** Tests whether the database data exists after server shuts down  
+   **Test Data:** Pre-existing database data  
+   **Expected Result:** Existing data should be display in both recent trades and order history  
+   **Steps:** i) User adds data via place trade ii) User stops server iii) user relaunches server iv) goes to webpage
+   v)enters valid login information iv) user goes to dashboard/trade history
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   iv) passport logic works 
+   **Post-conditions:** None
+   **Result:** Failed
+  As of the writing, the database is cleaned upon sever turn off thus data is not preserved 
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot23.png|alt=Test T23]]
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot5.png|alt=Test T23]]
 
-**24. Test Case ID: T10**  
-  
-   **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot24.png|alt=Test T24]]
 
