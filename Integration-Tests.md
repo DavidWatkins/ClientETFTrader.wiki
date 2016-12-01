@@ -214,13 +214,15 @@ Here are the tests :)
 
 **16. Test Case ID: T10**  
   
-   **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
-
+    **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the split trades are viewable when the trade is clicked on
+   **Test Data:** A valid order record  
+   **Expected Result:** A number of splits calculated by the algorithm showing amount, order id, fulfilled date,fuffiled      by date and status 
+  **Steps:** i) Input a valid order on dashboard ii) go to order history tab iii) click on order to view
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running iv) a
+   valid order is placed  
+   **Post-conditions:** i) None
+   **Result:** Passed
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot16.png|alt=Test T16]]
 
 **17. Test Case ID: T10**  
