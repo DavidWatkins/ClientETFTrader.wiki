@@ -6,6 +6,7 @@ Here are the tests :)
    **Summary:** Tests whether the login screen is displayed  
    **Test Data:** The URL of the site is input into the address bar of the web browser  
    **Expected Result:** The login page is displayed  
+   **Steps:** i) Enter the URL of the site 
    **Pre-conditions:** i) node server is running, ii) mongodb instance is running, iii) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
@@ -19,7 +20,8 @@ Here are the tests :)
    **Summary:** Tests whether the signup form is displayed  
    **Test Data:** None  
    **Expected Result:** The signup form is displayed  
-   **Pre-conditions:** i) User clicks the "Signup" link on the login page  
+   **Steps:** i) Click on the "Signup" link on the login page
+   **Pre-conditions:** i) node server is running, ii) mongodb instance is running, iii) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for the user to input email and password to signup  
 
    **Result:** PASS
@@ -31,8 +33,9 @@ Here are the tests :)
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the user can signup as a new user   
    **Test Data:** Email and Password is input into the corresponding fields on the signup form   
-   **Expected Result:** User's login information is stored in the database and the login page is displayed 
-   **Pre-conditions:** i) User inputs email and password in the signup form, ii) User presses the "Signup" button    
+   **Expected Result:** User's login information is stored in the database and the login page is displayed  
+   **Steps:** i) Click the "Signup" link on the login page, ii) Enter the email and password in the corresponding fields of the signup form, iii) Press the "Signup" button  
+   **Pre-conditions:** i) node server is running, ii) mongodb instance is running, iii) exchange_simulator server is running      
    **Post-conditions:** i) Waiting for user to log in using the account created    
 
    **Result:** PASS
@@ -45,7 +48,8 @@ Here are the tests :)
    **Summary:** Tests whether the user can login         
    **Test Data:** Email and Password is input into the corresponding fields on the login form    
    **Expected Result:** User is able to log in and the dashboard is displayed  
-   **Pre-conditions:** i) User's login information is stored in the database  
+   **Steps:** i) Enter the email and password in the corresponding fields of the login form, ii) Click the "Login" button  
+   **Pre-conditions:** i) User's login information is stored in the database, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running  
    **Post-conditions:** i) User is logged in and the dashboard is displayed   
 
    **Result:** PASS
@@ -58,7 +62,8 @@ Here are the tests :)
    **Summary:** Tests whether the dashboard is displayed correctly    
    **Test Data:** None  
    **Expected Result:** All the elements of the dashboard page are displayed correctly    
-   **Pre-conditions:** i) User is logged in    
+   **Steps:** i) Login to the site by entering a valid username and password, and pressing the "Login" button on the login page  
+   **Pre-conditions:** i) User is logged in, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for the user to submit an order    
 
    **Result:** PASS
@@ -71,7 +76,8 @@ Here are the tests :)
    **Summary:** Tests whether the graph of ETF top bids over time is working correctly on the dashboard  
    **Test Data:** The ETF top bids from the server   
    **Expected Result:** The data is displayed correctly and the user is able to hover over a data-point in the graph to get more detail    
-   **Pre-conditions:** i) mongodb instance is running, ii) exchange_simulator server is running, iii) user is logged in     
+   **Steps:** i) User is logged in to the site and is on the dashboard page  
+   **Pre-conditions:** i) User is logged in, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for the user to submit an order  
 
    **Result:** PASS
@@ -84,7 +90,8 @@ Here are the tests :)
    **Summary:** Tests whether the order history is clean for a new user    
    **Test Data:** The order history of a new user in the database     
    **Expected Result:** The order history is empty, i.e. no previous orders are displayed in the "Past Trades" page     
-   **Pre-conditions:** i) User clicked on the "Past Trades" link on the sidebar, ii) User is logged in using a new account    
+   **Steps:** i) Click the "Signup" link on the Login page, ii) Enter the email and password and click the "Signup" button on the Signup page to register a new user, iii) Login to the site by entering the email and password of the new user account and clicking the "Login" button on the Login page, iv) Click on the "Past Trades" link on the sidebar  
+   **Pre-conditions:** i) User is logged in using a new account, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running      
    **Post-conditions:** i) The order history is displayed to the user    
 
    **Result:** PASS
@@ -97,7 +104,8 @@ Here are the tests :)
    **Summary:** Tests whether the user can input an amount into the input box in the "Place Trade" section of the dashboard      
    **Test Data:** An amount is typed into the input box in the "Place Trade" section of the dashboard   
    **Expected Result:** The user is able to input an amount in the "Place Trade" section of the dashboard   
-   **Pre-conditions:** i) User is logged in    
+   **Steps:** i) Login to the site, ii) Enter an amount on the input box in the "Place Trade" section of the dashboard page  
+   **Pre-conditions:** i) User is logged in, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running      
    **Post-conditions:** i) Waiting for user to click the "Add Trade" button      
 
    **Result:** PASS
@@ -110,7 +118,8 @@ Here are the tests :)
    **Summary:** Tests whether a confirmation message is displayed when the user adds a trade    
    **Test Data:** An amount is input by the user to add a new trade    
    **Expected Result:** A confirmation message is displayed, asking the user to either confirm or cancel the trade    
-   **Pre-conditions:** i) User clicked the "Add Trade" button    
+   **Steps:** i) Login to the site, ii) Enter an amount on the input box in the "Place Trade" section of the dasboard page, iii) Click the "Add Trade" button  
+   **Pre-conditions:** i) User is logged in, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running      
    **Post-conditions:** i) Waiting for the user to confirm or cancel the trade    
 
    **Result:** PASS
@@ -123,7 +132,8 @@ Here are the tests :)
    **Summary:** Tests whether a newly added trade is displayed in the "5 Most Recent Trades" section of the dashboard    
    **Test Data:** The trade history of the user    
    **Expected Result:** The newly added trade is divided properly and displayed in the "5 Most Recent Trades" section of the dashboard    
-   **Pre-conditions:** i) User has added a trade with a valid amount     
+   **Steps:** i) Login to the site, ii) Enter a valid amount in the input box in the "Place Trade" section of the dashboard page, iii) Click the "Add Trade" button, iv) Click the "OK" button to confirm adding the trade  
+   **Pre-conditions:** i) User is logged in, ii) User has added a trade with a valid amount, iii) node server is running, iv) mongodb instance is running, v) exchange_simulator server is running        
    **Post-conditions:** i) The newly added trade is displayed in the "5 Most Recent Trades" section    
 
    **Result:** PASS
