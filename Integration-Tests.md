@@ -215,27 +215,29 @@ Here are the tests :)
 **16. Test Case ID: T10**  
     
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the split trades are viewable when the trade is clicked on
+   **Summary:** Tests whether the split trades are viewable when the trade is clicked on   
    **Test Data:** A valid order record  
-   **Expected Result:** A number of splits calculated by the algorithm showing amount, order id, fulfilled date,fuffiled      by date and status  
-  **Steps:** i) Input a valid order on dashboard ii) go to order history tab iii) click on order to view
+   **Expected Result:** A number of splits calculated by the algorithm showing amount, order id, fulfilled date,fufilled by date and status  
+   **Steps:** i) Input a valid order on dashboard ii) go to order history tab iii) click on order to view   
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running iv) a
    valid order is placed  v) exchange-simulator gets order vi) the exchanged simulator is polled    
    **Post-conditions:** i) None  
-   **Result:** Passed
+
+   **Result:** PASS
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot16.png|alt=Test T16]]
 
 **17. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi    
-   **Summary:** Tests whether a fulfilled trade shows in the recent 5 trades 
+   **Summary:** Tests whether a fulfilled trade shows in the recent 5 trades   
    **Test Data:** The divided trade that has a status of fulfilled   
    **Expected Result:** The fufilled trade is display with the correct data matching the order history     
-   **Steps**: 1) Submit a trade on the dashboard 2) Refresh Page until the status of a divided trade is set to fulfilled  
+   **Steps**: i) Submit a trade on the dashboard ii) Refresh Page until the status of a divided trade is set to fulfilled  
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
     v) exchange-simulator gets order vi) the exchanged simulator is polled vii) the order gets fulfilled at some point     
-   **Post-conditions:** The order history gets overwritten when more trade occur    
-    **Result**:Passed
+   **Post-conditions:** The order history gets overwritten when more trade occur  
+  
+   **Result**: PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot17.png|alt=Test T17]]
 
@@ -244,26 +246,28 @@ Here are the tests :)
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether a negative invalid amount leads to a split trade  
    **Test Data:** An negative invalid amount   
-   **Expected Result:** The split should not occur      
+   **Expected Result:** The split should not occur     
+   **Steps** i) submit a negative amount to sell on the dashboard ii) go to order history iii)Click on the negative invalid amount     
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running 
    iv) An negative amount is accepted    
-   **Steps** i) submit a negative amount to sell on the dashboard ii) go to order history iii)Click on the negative invalid amount    
    **Post-conditions:** i) None  
-   **Result:**Passed
+
+   **Result:** PASS
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot19.png|alt=Test T18]]
 
 **19. Test Case ID: T10**  
   
-    **Authors:** Brett Jervey, Soul Joshi    
+   **Authors:** Brett Jervey, Soul Joshi    
    **Summary:** Tests whether a 0 amount leads to a split trade   
    **Test Data:** An negative 0 amount     
-   **Expected Result:** The split should not occur        
+   **Expected Result:** The split should not occur     
+   **Steps** i) submit a negative amount to sell on the dashboard ii) go to order history iii)Click on the 0 invalid amount         
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running 
    iv) An 0 amount is accepted      
-   **Steps** i) submit a negative amount to sell on the dashboard ii) go to order history iii)Click on the 0 invalid amount      
    **Post-conditions:** i) None   
-   **Result:**Passed  
+
+   **Result:** PASS    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot18.png|alt=Test T19]]
 
@@ -272,12 +276,12 @@ Here are the tests :)
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether an invalid amount show up on recent trades  
    **Test Data:** An negative invalid amount  
-   **Expected Result:** The invalid does not show up since a split should not occur 
+   **Expected Result:** The invalid does not show up since a split should not occur   
    **Steps:** i) Submit an invalid amount ii) Refresh the page  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   iv)the webpage accepts a negative invalid amount  v) Split does not occur   
-   **Post-conditions:** None  
-   **Result:** Passed
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running, iv)the webpage accepts a negative invalid amount, v) Split does not occur   
+   **Post-conditions:** None   
+
+   **Result:** PASS   
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T20]]
 
 **21. Test Case ID: T10**  
@@ -289,10 +293,10 @@ Here are the tests :)
    **Steps:** Other than being on the Dashboard the user does nothing   
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running
     iv) The chart logic is working     
-   **Post-conditions:** Should Update again
-   **Result:**  Passed   
-    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T22]]
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot22.png|alt=Test T21]]
+   **Post-conditions:** Should Update again   
+   **Result:**  PASS      
+    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T21]]   
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot22.png|alt=Test T22]]
 
 **22. Test Case ID: T10**  
   
@@ -300,11 +304,11 @@ Here are the tests :)
    **Summary:** Tests whether the user can log out   
    **Test Data:** None  
    **Expected Result:** A blank login page is displayed    
-   **Steps:** i) User is on any of the pages ii) The user clicks on logout  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   iv) Passport logic works
+   **Steps:** i) User is on any of the pages, ii) The user clicks on logout  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running, iv) Passport logic works   
    **Post-conditions:** i) Waiting for user to input login information    
-   **Result:** Passed
+
+   **Result:** PASS   
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot24.png|alt=Test T22]]
 
 **23. Test Case ID: T10**  
@@ -313,13 +317,12 @@ Here are the tests :)
    **Summary:** Tests whether the database data exists after server shuts down  
    **Test Data:** Pre-existing database data  
    **Expected Result:** Existing data should be display in both recent trades and order history  
-   **Steps:** i) User adds data via place trade ii) User stops server iii) user relaunches server iv) goes to webpage
-   v)enters valid login information iv) user goes to dashboard/trade history
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   iv) passport logic works 
-   **Post-conditions:** None
-   **Result:** Failed
-  As of the writing, the database is cleaned upon sever turn off thus data is not preserved 
+   **Steps:** i) User adds data via place trade, ii) User stops server, iii) user relaunches server, iv) goes to webpage, v)enters valid login information, iv) user goes to dashboard/trade history
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running, iv) passport logic works  
+   **Post-conditions:** None   
+
+   **Result:** FAIL   
+  (As of the writing, the database is cleaned upon sever turn off thus data is not preserved)   
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot5.png|alt=Test T23]]
 
