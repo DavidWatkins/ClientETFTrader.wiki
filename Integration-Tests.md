@@ -9,7 +9,7 @@ Here are the tests :)
       * node server is running
       * mongodb is running
       * exchange-simulator server is running  
-
+   
    Post-conditions: 
       * Waiting for user to input login information  
 
