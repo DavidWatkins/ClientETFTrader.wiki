@@ -140,7 +140,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot10.png|alt=Test T10]]  
 
-**11. Test Case ID: T10**  
+**11. Test Case ID: T11**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether a newly added trade is displayed in the "Past Trades" page  
@@ -154,7 +154,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot11.png|alt=Test T11]]
 
-**12. Test Case ID: T10**  
+**12. Test Case ID: T12**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the user can add another order when there are unfulfilled orders pending       
@@ -168,7 +168,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot12.png|alt=Test T12]]
 
-**13. Test Case ID: T10**  
+**13. Test Case ID: T13**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the previous orders of the user are displayed in the "Past Trades" page and are sorted by the date added  
@@ -182,7 +182,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot13.png|alt=Test T13]]
 
-**14. Test Case ID: T10**  
+**14. Test Case ID: T14**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether orders of 0 amount are rejected    
@@ -197,7 +197,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot14.png|alt=Test T14]]
 
-**15. Test Case ID: T10**  
+**15. Test Case ID: T15**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether orders of negative amount are rejected    
@@ -212,7 +212,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot15.png|alt=Test T15]]
 
-**16. Test Case ID: T10**  
+**16. Test Case ID: T16**  
     
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the split trades are viewable when the trade is clicked on   
@@ -227,7 +227,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot16.png|alt=Test T16]]
 
-**17. Test Case ID: T10**  
+**17. Test Case ID: T17**  
   
    **Authors:** Brett Jervey, Soul Joshi    
    **Summary:** Tests whether a fulfilled trade shows in the recent 5 trades   
@@ -241,7 +241,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot17.png|alt=Test T17]]
 
-**18. Test Case ID: T10**  
+**18. Test Case ID: T18**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether a negative invalid amount leads to a split trade  
@@ -256,7 +256,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot19.png|alt=Test T18]]
 
-**19. Test Case ID: T10**  
+**19. Test Case ID: T19**  
   
    **Authors:** Brett Jervey, Soul Joshi    
    **Summary:** Tests whether a 0 amount leads to a split trade   
@@ -271,7 +271,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot18.png|alt=Test T19]]
 
-**20. Test Case ID: T10**  
+**20. Test Case ID: T20**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether an invalid amount show up on recent trades  
@@ -285,7 +285,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T20]]
 
-**21. Test Case ID: T10**  
+**21. Test Case ID: T21**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** The Dashboard chart refreshes after a set amount of time to display more data   
@@ -298,11 +298,11 @@ Here are the tests :)
 
    **Result:**  PASS      
 
-    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T21]]   
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T21]]   
    
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot22.png|alt=Test T22]]
 
-**22. Test Case ID: T10**  
+**22. Test Case ID: T22**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the user can log out   
@@ -316,7 +316,7 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot24.png|alt=Test T22]]
 
-**23. Test Case ID: T10**  
+**23. Test Case ID: T23**  
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the database data exists after server shuts down  
