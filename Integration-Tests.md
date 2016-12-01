@@ -17,7 +17,7 @@ Here are the tests :)
    **Summary:** Tests whether the signup form is displayed  
    **Test Data:** None  
    **Expected Result:** The signup form is displayed  
-   **Pre-conditions:** i) User clicks the "Signup" link on the login page
+   **Pre-conditions:** i) User clicks the "Signup" link on the login page  
    **Post-conditions:** i) Waiting for user to input email and password to signup  
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot2.png|alt=Test T2]] 
