@@ -18,7 +18,7 @@ Here are the tests :)
    **Test Data:** None  
    **Expected Result:** The signup form is displayed  
    **Pre-conditions:** i) User clicks the "Signup" link on the login page  
-   **Post-conditions:** i) Waiting for user to input email and password to signup  
+   **Post-conditions:** i) Waiting for the user to input email and password to signup  
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot2.png|alt=Test T2]] 
 
@@ -49,7 +49,7 @@ Here are the tests :)
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the dashboard is displayed correctly    
    **Test Data:** None  
-   **Expected Result:** All the elements of the dashboard page is displayed correctly    
+   **Expected Result:** All the elements of the dashboard page are displayed correctly    
    **Pre-conditions:** i) User is logged in    
    **Post-conditions:** i) Waiting for the user to submit an order    
 
@@ -58,11 +58,11 @@ Here are the tests :)
 **6. Test Case ID: T6**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the graph of ETF top bids over time is working correctly on the dashboard     
+   **Summary:** Tests whether the graph of ETF top bids over time is working correctly on the dashboard  
    **Test Data:** The ETF top bids from the server   
    **Expected Result:** The data is displayed correctly and the user is able to hover over a data-point in the graph to get more detail    
    **Pre-conditions:** i) mongodb instance is running, ii) exchange_simulator server is running, iii) user is logged in     
-   **Post-conditions:** i) Waiting for user to submit an order  
+   **Post-conditions:** i) Waiting for the user to submit an order  
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot6.png|alt=Test T6]] 
   
@@ -70,8 +70,8 @@ Here are the tests :)
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the order history is clean for a new user    
-   **Test Data:** The order history in the database of a new user    
-   **Expected Result:** The order history is empty, i.e. there are no orders in the "Past Trades" page     
+   **Test Data:** The order history of a new user in the database     
+   **Expected Result:** The order history is empty, i.e. no previous orders are displayed in the "Past Trades" page     
    **Pre-conditions:** i) User clicked on the "Past Trades" link on the sidebar, ii) User is logged in using a new account    
    **Post-conditions:** i) The order history is displayed to the user    
 
@@ -80,7 +80,7 @@ Here are the tests :)
 **8. Test Case ID: T8**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the user can input an amount in the "Place Trade" section of the dashboard      
+   **Summary:** Tests whether the user can input an amount into the input box in the "Place Trade" section of the dashboard      
    **Test Data:** An amount is typed into the input box in the "Place Trade" section of the dashboard   
    **Expected Result:** The user is able to input an amount in the "Place Trade" section of the dashboard   
    **Pre-conditions:** i) User is logged in    
@@ -93,9 +93,9 @@ Here are the tests :)
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether a confirmation message is displayed when the user adds a trade    
    **Test Data:** An amount is input by the user to add a new trade    
-   **Expected Result:** The login page is displayed  
+   **Expected Result:** A confirmation message is displayed, asking the user to either confirm or cancel the trade    
    **Pre-conditions:** i) User clicked the "Add Trade" button    
-   **Post-conditions:** i) Waiting for user to confirm or cancel the trade    
+   **Post-conditions:** i) Waiting for the user to confirm or cancel the trade    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot9.png|alt=Test T9]] 
   
@@ -106,7 +106,7 @@ Here are the tests :)
    **Test Data:** The trade history of the user    
    **Expected Result:** The newly added trade is divided properly and displayed in the "5 Most Recent Trades" section of the dashboard    
    **Pre-conditions:** i) User has added a trade with a valid amount     
-   **Post-conditions:** i) Waiting for user to add more trades    
+   **Post-conditions:** i) The newly added trade is displayed in the "5 Most Recent Trades" section    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot10.png|alt=Test T10]]  
 
