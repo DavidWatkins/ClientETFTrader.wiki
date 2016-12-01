@@ -14,7 +14,7 @@ Here are the tests :)
 **2. Test Case ID: T2**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
+   **Summary:** Tests whether the user can signup as a new user  
    **Test Data:** The URL of the homepage is input into the address bar of the web browser  
    **Expected Result:** The login page is displayed  
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
