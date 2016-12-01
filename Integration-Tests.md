@@ -42,7 +42,7 @@ Here are the tests :)
    **Pre-conditions:** i) User's login information is stored in the database  
    **Post-conditions:** i) User is logged in and the homepage is displayed   
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot4.png|alt=Test T4]] 
   
 **5. Test Case ID: T5**  
   
