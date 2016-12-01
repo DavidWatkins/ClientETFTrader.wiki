@@ -159,22 +159,24 @@ Here are the tests :)
 **14. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether orders of 0 amount are rejected    
+   **Test Data:** An order of amount 0 is added by the user    
+   **Expected Result:** An error message is displayed saying the amount is not valid    
+   **Pre-conditions:** i) User is logged in    
+   **Post-conditions:** i) Error message is displayed saying the amount is not valid     
+   **Result:** FAIL (The order of 0 amount does not give an error and is added to the order history of the user)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot14.png|alt=Test T1]]
 
 **15. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether orders of negative amount are rejected    
+   **Test Data:** An order of a negative amount is added by the user    
+   **Expected Result:** An error message is displayed saying the amount is not valid    
+   **Pre-conditions:** i) User is logged in    
+   **Post-conditions:** i) Error message is displayed saying the amount is not valid     
+   **Result:** FAIL (The order of negative amount does not give an error and is added to the order history of the user)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot15.png|alt=Test T1]]
 
