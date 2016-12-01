@@ -4,7 +4,7 @@ Here are the tests :)
   
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Test Data:** The URL of the site is input into the address bar of the web browser  
    **Expected Result:** The login page is displayed  
    **Pre-conditions:** i) node server is running, ii) mongodb instance is running, iii) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
