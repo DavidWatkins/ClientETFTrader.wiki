@@ -146,7 +146,8 @@ Here are the tests :)
    **Summary:** Tests whether a newly added trade is displayed in the "Past Trades" page  
    **Test Data:** The trade history of the user in the database    
    **Expected Result:** The newly added trade is displayed in the "Past Trades" page   
-   **Pre-conditions:** i) User added a new trade    
+   **Steps:** i) Login to the site, ii) Enter a valid amount in the input box in the "Place Trade" section of the dashboard page, iii) Click the "Add Trade" button, iv) Click the "OK" button to confirm adding the trade, v) Click on the "Past Trades" link on the sidebar  
+   **Pre-conditions:** i) User is logged in, ii) User has added a trade with a valid amount, iii) node server is running, iv) mongodb instance is running, v) exchange_simulator server is running  
    **Post-conditions:** i) The order history of the user is displayed in the "Past Trade" page, including the newly added trade    
 
    **Result:** PASS
@@ -159,7 +160,8 @@ Here are the tests :)
    **Summary:** Tests whether the user can add another order when there are unfulfilled orders pending       
    **Test Data:** A new order is added by the user     
    **Expected Result:** The new order is added to the database     
-   **Pre-conditions:** i) User has unfulfilled orders pending    
+   **Steps:** i) Login to the site, ii) Enter a valid amount in the input box in the "Place Trade" section of the dashboard page, iii) Click the "Add Trade" button, iv) Click the "OK" button to confirm adding the trade, v) Repeat steps ii to iv to add another order    
+   **Pre-conditions:** i) User is logged in, ii) User has unfulfilled orders pending, iii) User has added a trade with a valid amount, iv) node server is running, v) mongodb instance is running, vi) exchange_simulator server is running  
    **Post-conditions:** i) The new order is added to the database     
 
    **Result:** PASS
@@ -172,7 +174,8 @@ Here are the tests :)
    **Summary:** Tests whether the previous orders of the user are displayed in the "Past Trades" page and are sorted by the date added  
    **Test Data:** The order history of the user in the database    
    **Expected Result:** The order history is displayed, sorted by the date added    
-   **Pre-conditions:** i) The user has added at least two orders    
+   **Steps:** i) Login to the site using an account that has added at least two orders, ii) Click on the "Past Trades" link on the sidebar  
+   **Pre-conditions:** i) User is logged in, ii) User has added at least two orders, iii) node server is running, iv) mongodb instance is running, v) exchange_simulator server is running      
    **Post-conditions:** i) The order history of the user is displayed  
 
    **Result:** PASS
@@ -185,7 +188,8 @@ Here are the tests :)
    **Summary:** Tests whether orders of 0 amount are rejected    
    **Test Data:** An order of amount 0 is added by the user    
    **Expected Result:** An error message is displayed saying the amount is not valid    
-   **Pre-conditions:** i) User is logged in    
+   **Steps:** i) Login to the site, ii) Enter "0" on the input box in the "Place Order" section of the dashboard page, iii) Click on the "Add Trade" button  
+   **Pre-conditions:** i) User is logged in, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running  
    **Post-conditions:** i) Error message is displayed saying the amount is not valid     
 
    **Result:** FAIL  
@@ -199,7 +203,8 @@ Here are the tests :)
    **Summary:** Tests whether orders of negative amount are rejected    
    **Test Data:** An order of a negative amount is added by the user    
    **Expected Result:** An error message is displayed saying the amount is not valid    
-   **Pre-conditions:** i) User is logged in    
+   **Steps:** i) Login to the site, ii) Enter a negative amount on the input box in the "Place Order" section of the dashboard page, iii) Click on the "Add Trade" button  
+   **Pre-conditions:** i) User is logged in, ii) node server is running, iii) mongodb instance is running, iv) exchange_simulator server is running   
    **Post-conditions:** i) Error message is displayed saying the amount is not valid     
 
    **Result:** FAIL  
