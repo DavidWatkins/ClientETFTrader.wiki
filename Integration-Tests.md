@@ -53,7 +53,7 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot5.png|alt=Test T5]] 
   
 **6. Test Case ID: T6**  
   
@@ -64,7 +64,7 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot6.png|alt=Test T6]] 
   
 **7. Test Case ID: T7**  
   
@@ -75,7 +75,7 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot7.png|alt=Test T7]] 
   
 **8. Test Case ID: T8**  
   
@@ -86,7 +86,7 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot8.png|alt=Test T8]] 
   
 **9. Test Case ID: T9**  
   
@@ -97,7 +97,7 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot9.png|alt=Test T9]] 
   
 **10. Test Case ID: T10**  
   
@@ -108,7 +108,7 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot10.png|alt=Test T10]]  
 
 **11. Test Case ID: T10**  
   
