@@ -9,6 +9,8 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb instance is running, iii) exchange_simulator server is running  
    **Post-conditions:** i) Waiting for user to input login information  
 
+   **Result:** PASS
+
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]   
    
 **2. Test Case ID: T2**  
@@ -102,7 +104,7 @@ Here are the tests :)
 **10. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the newly added trade is displayed in the "5 Most Recent Trades" section of the dashboard    
+   **Summary:** Tests whether a newly added trade is displayed in the "5 Most Recent Trades" section of the dashboard    
    **Test Data:** The trade history of the user    
    **Expected Result:** The newly added trade is divided properly and displayed in the "5 Most Recent Trades" section of the dashboard    
    **Pre-conditions:** i) User has added a trade with a valid amount     
@@ -113,33 +115,33 @@ Here are the tests :)
 **11. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether a newly added trade is displayed in the "Past Trades" page  
+   **Test Data:** The trade history of the user in the database    
+   **Expected Result:** The newly added trade is displayed in the "Past Trades" page   
+   **Pre-conditions:** i) User added a new trade    
+   **Post-conditions:** i) The order history of the user is displayed in the "Past Trade" page, including the newly added trade    
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot11.png|alt=Test T1]]
 
 **12. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the user can add another order when there are unfulfilled orders pending       
+   **Test Data:** A new order is added by the user     
+   **Expected Result:** The new order is added to the database     
+   **Pre-conditions:** i) User has unfulfilled orders pending    
+   **Post-conditions:** i) The new order is added to the database     
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot12.png|alt=Test T1]]
 
 **13. Test Case ID: T10**  
   
    **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+   **Summary:** Tests whether the previous orders of the user are displayed in the "Past Trades" page and are sorted by the date added  
+   **Test Data:** The order history of the user in the database    
+   **Expected Result:** The order history is displayed, sorted by the date added    
+   **Pre-conditions:** i) The user has added at least two orders    
+   **Post-conditions:** i) The order history of the user is displayed  
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot13.png|alt=Test T1]]
 
