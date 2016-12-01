@@ -251,18 +251,21 @@ Here are the tests :)
    **Post-conditions:** i) None  
    **Result:**Passed
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot18.png|alt=Test T18]]
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot19.png|alt=Test T18]]
 
 **19. Test Case ID: T10**  
   
-   **Authors:** Brett Jervey, Soul Joshi  
-   **Summary:** Tests whether the login screen is displayed  
-   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
-   **Expected Result:** The login page is displayed  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-   **Post-conditions:** i) Waiting for user to input login information  
+    **Authors:** Brett Jervey, Soul Joshi    
+   **Summary:** Tests whether a 0 amount leads to a split trade   
+   **Test Data:** An negative 0 amount     
+   **Expected Result:** The split should not occur        
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running 
+   iv) An 0 amount is accepted      
+   **Steps** i) submit a negative amount to sell on the dashboard ii) go to order history iii)Click on the 0 invalid amount      
+   **Post-conditions:** i) None   
+   **Result:**Passed  
 
-   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot19.png|alt=Test T19]]
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot18.png|alt=Test T19]]
 
 **20. Test Case ID: T10**  
   
