@@ -227,14 +227,14 @@ Here are the tests :)
 
 **17. Test Case ID: T10**  
   
-   **Authors:** Brett Jervey, Soul Joshi  
+   **Authors:** Brett Jervey, Soul Joshi    
    **Summary:** Tests whether a fulfilled trade shows in the recent 5 trades 
    **Test Data:** The divided trade that has a status of fulfilled 
-   **Expected Result:** The fufilled trade is display with the correct data matching the order history 
-   **Steps**: 1) Submit a trade on the dashboard 2) Refresh Page until the status of a divided trade is set to fulfilled
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running
-    v) exchange-simulator gets order vi) the exchanged simulator is polled vii) the order gets fulfilled at some point   
-   **Post-conditions:** The order history gets overwritten when more trade occur  
+   **Expected Result:** The fufilled trade is display with the correct data matching the order history   
+   **Steps**: 1) Submit a trade on the dashboard 2) Refresh Page until the status of a divided trade is set to fulfilled  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+    v) exchange-simulator gets order vi) the exchanged simulator is polled vii) the order gets fulfilled at some point     
+   **Post-conditions:** The order history gets overwritten when more trade occur    
     **Result**:Passed
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot17.png|alt=Test T17]]
@@ -244,10 +244,10 @@ Here are the tests :)
    **Authors:** Brett Jervey, Soul Joshi  
    **Summary:** Tests whether a negative invalid amount leads to a split trade
    **Test Data:** An negative invalid amount 
-   **Expected Result:** The split should not occur  
+   **Expected Result:** The split should not occur    
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running 
-   iv) An negative amount is accepted  
-   **Steps** i) submit a negative amount to sell on the dashboard ii) go to order history iii)Click on the negative invalid amount  
+   iv) An negative amount is accepted    
+   **Steps** i) submit a negative amount to sell on the dashboard ii) go to order history iii)Click on the negative invalid amount    
    **Post-conditions:** i) None  
    **Result:**Passed
 
