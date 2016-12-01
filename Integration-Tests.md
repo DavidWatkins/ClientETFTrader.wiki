@@ -110,5 +110,157 @@ Here are the tests :)
 
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]] 
 
+**11. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
 
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**12. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**13. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**14. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**15. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**16. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**17. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**18. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**19. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**20. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**21. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**22. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**23. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
+
+**24. Test Case ID: T10**  
+  
+   **Authors:** Brett Jervey, Soul Joshi  
+   **Summary:** Tests whether the login screen is displayed  
+   **Test Data:** The URL of the homepage is input into the address bar of the web browser  
+   **Expected Result:** The login page is displayed  
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
+   **Post-conditions:** i) Waiting for user to input login information  
+
+   [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot1.png|alt=Test T1]]
 
