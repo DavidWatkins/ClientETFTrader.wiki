@@ -223,7 +223,8 @@ Here are the tests :)
    valid order is placed  v) exchange-simulator gets order vi) the exchanged simulator is polled    
    **Post-conditions:** i) None  
 
-   **Result:** PASS
+   **Result:** PASS    
+
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot16.png|alt=Test T16]]
 
 **17. Test Case ID: T10**  
@@ -233,8 +234,7 @@ Here are the tests :)
    **Test Data:** The divided trade that has a status of fulfilled   
    **Expected Result:** The fufilled trade is display with the correct data matching the order history     
    **Steps**: i) Submit a trade on the dashboard ii) Refresh Page until the status of a divided trade is set to fulfilled  
-   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running  
-    v) exchange-simulator gets order vi) the exchanged simulator is polled vii) the order gets fulfilled at some point     
+   **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running, iv) exchange-simulator gets order, v) the exchanged simulator is polled vi) the order gets fulfilled at some point     
    **Post-conditions:** The order history gets overwritten when more trade occur  
   
    **Result**: PASS
@@ -281,7 +281,8 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running, iv)the webpage accepts a negative invalid amount, v) Split does not occur   
    **Post-conditions:** None   
 
-   **Result:** PASS   
+   **Result:** PASS    
+
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T20]]
 
 **21. Test Case ID: T10**  
@@ -293,9 +294,12 @@ Here are the tests :)
    **Steps:** Other than being on the Dashboard the user does nothing   
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running
     iv) The chart logic is working     
-   **Post-conditions:** Should Update again   
+   **Post-conditions:** Should Update again    
+
    **Result:**  PASS      
+
     [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot21.png|alt=Test T21]]   
+   
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot22.png|alt=Test T22]]
 
 **22. Test Case ID: T10**  
@@ -308,7 +312,8 @@ Here are the tests :)
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running, iv) Passport logic works   
    **Post-conditions:** i) Waiting for user to input login information    
 
-   **Result:** PASS   
+   **Result:** PASS    
+
    [[https://github.com/DavidWatkins/ClientETFTrader/raw/tests/pics/snapshot24.png|alt=Test T22]]
 
 **23. Test Case ID: T10**  
