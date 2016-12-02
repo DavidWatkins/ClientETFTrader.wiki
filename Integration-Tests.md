@@ -322,7 +322,7 @@ Here are the tests :)
    **Summary:** Tests whether the database data exists after server shuts down  
    **Test Data:** Pre-existing database data  
    **Expected Result:** Existing data should be display in both recent trades and order history  
-   **Steps:** i) User adds data via place trade, ii) User stops server, iii) user relaunches server, iv) goes to webpage, v)enters valid login information, iv) user goes to dashboard/trade history
+   **Steps:** i) User adds data via place trade, ii) User stops server, iii) user relaunches server, iv) goes to webpage, v)enters valid login information, iv) user goes to dashboard/trade history   
    **Pre-conditions:** i) node server is running, ii) mongodb is running, iii) exchange-simulator server is running, iv) passport logic works  
    **Post-conditions:** None   
 
